@@ -80,7 +80,7 @@
     padding-block: var(--sem-space-padding-2xl) var(--sem-space-padding-lg);
     border-radius: 0 0 var(--sem-border-radius-xl) var(--sem-border-radius-xl);
     row-gap: 0.5rem;
-    transition: 0.5s ease-in-out;
+    transition: 0.3s ease-in-out;
     box-shadow: 0 5px 10px rgba(0, 0, 0, 0.2);
 
     @media screen and (width < 36rem) {
